@@ -57,6 +57,7 @@ set(
   test/lib/logging.cpp
   test/lib/taint.cpp
   test/lib/random.cpp
+  test/lib/structural_compare.cpp
   test/small-step/util.cpp
   test/z3-solver/constraints.cpp
 )
