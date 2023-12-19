@@ -47,6 +47,7 @@ set (GTEST_UNITTEST_SOURCES
   gtest/frontend_test.cpp
   gtest/opeq_test.cpp
   gtest/parser_source_mapping.cpp
+  gtest/structural_compare_test.cpp
   gtest/ordered_map.cpp
   gtest/ordered_set.cpp
   gtest/parser_unroll.cpp
