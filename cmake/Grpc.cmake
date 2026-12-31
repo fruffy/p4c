@@ -24,6 +24,8 @@ function(p4c_obtain_grpc)
       "CMAKE_UNITY_BUILD OFF"
       "gRPC_INSTALL OFF"
       "gRPC_PROTOBUF_PROVIDER package"
+      # P4Runtime uses full Protobuf, even if an earlier Flay build cached the lite runtime.
+      "gRPC_USE_PROTO_LITE OFF"
       "gRPC_SSL_PROVIDER package"
       "gRPC_ZLIB_PROVIDER package"
   )
